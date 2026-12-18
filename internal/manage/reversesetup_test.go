@@ -372,7 +372,7 @@ func TestTheReverseWizardOrder(t *testing.T) {
 			`tui.PromptDefault("Tunnel Name"`,
 			`"Edge IP (Optional, For A CDN)"`,
 			"askPck(&s)",
-			"askConnectionOptions(&s, link.Port)",
+			"askConnectionOptions(&s, link.Port, managedTransport(link.Tr))",
 			`tui.Confirm("Create This Tunnel"`,
 		}},
 		{"func SetupClient", []string{
@@ -382,7 +382,7 @@ func TestTheReverseWizardOrder(t *testing.T) {
 			`tui.Prompt("Tunnel Port: ")`,
 			`tui.PromptDefault("Tunnel Name"`,
 			`tui.Prompt("Security Token (From The Iran Server): ")`,
-			"askConnectionOptions(&s, remotePort)",
+			"askConnectionOptions(&s, remotePort, managedTransport(transport))",
 			"choosePreset(s.Transport)",
 			`tui.Confirm("Create This Tunnel"`,
 		}},
