@@ -2514,10 +2514,6 @@ func RunConnTestKharejWithOutbound(ctx context.Context, raw string, out io.Write
 	return runConnTestKharejLinkWithOutbound(ctx, link, out, live, outbound)
 }
 
-func runConnTestKharejLink(ctx context.Context, link ConnTestLink, out io.Writer, live func([]ConnTestResult)) ([]ConnTestResult, ConnTestBest, error) {
-	return runConnTestKharejLinkWithOutbound(ctx, link, out, live, ctOutboundFromContext(ctx))
-}
-
 func runConnTestKharejLinkWithOutbound(ctx context.Context, link ConnTestLink, out io.Writer, live func([]ConnTestResult), outbound *network.Outbound) ([]ConnTestResult, ConnTestBest, error) {
 	ctx = ctWithOutbound(ctx, outbound)
 	until := time.Unix(link.Until, 0)
