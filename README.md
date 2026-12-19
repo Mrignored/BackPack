@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AminMGMT/BackPack/releases/latest">
+  <a href="https://github.com/Mrignored/BackPack/releases/latest">
     <img src="https://img.shields.io/github/v/release/AminMGMT/BackPack?logo=github&label=release&color=orange" alt="Latest release">
   </a>
   <a href="go.mod">
@@ -18,10 +18,10 @@
   <a href="LICENSE">
     <img src="https://img.shields.io/github/license/AminMGMT/BackPack?color=orange" alt="License">
   </a>
-  <a href="https://github.com/AminMGMT/BackPack/stargazers">
+  <a href="https://github.com/Mrignored/BackPack/stargazers">
     <img src="https://img.shields.io/github/stars/AminMGMT/BackPack?style=flat&logo=github&color=orange" alt="GitHub stars">
   </a>
-  <a href="https://github.com/AminMGMT/BackPack/releases">
+  <a href="https://github.com/Mrignored/BackPack/releases">
     <img src="https://img.shields.io/github/downloads/AminMGMT/BackPack/total?logo=github&label=downloads&color=orange" alt="Downloads">
   </a>
 </p>
@@ -44,7 +44,7 @@
 On both servers:
 
 ```bash
-bash <(curl -fsSL https://raw.githubusercontent.com/AminMGMT/BackPack/main/install.sh)
+bash <(curl -fsSL https://raw.githubusercontent.com/Mrignored/BackPack/main/install.sh)
 ```
 
 Then:
