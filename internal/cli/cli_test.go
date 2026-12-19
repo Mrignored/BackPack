@@ -9,6 +9,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/backpack/backpack/internal/app"
 	"github.com/backpack/backpack/internal/metrics"
 )
 
@@ -48,7 +49,7 @@ func TestVersionCarriesTheSourceInBothForms(t *testing.T) {
 	if plain.Code != CodeOK {
 		t.Fatalf("version exited %d", plain.Code)
 	}
-	if !strings.Contains(plain.Out, "github.com/AminMGMT/BackPack") {
+	if !strings.Contains(plain.Out, app.SourceURL) {
 		t.Error("the plain version output does not name the source")
 	}
 	if strings.Contains(plain.Out, "Based on") {
